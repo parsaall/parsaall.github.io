@@ -1,0 +1,1 @@
+(()=>{(function(){var e=document.documentElement,t=null;e.classList.add("js");try{t=localStorage.getItem("theme")}catch{}e.dataset.theme=t==="dark"?"dark":"light",addEventListener("error",function(a){a.target.type==="module"&&e.classList.remove("js")},!0)})();})();
